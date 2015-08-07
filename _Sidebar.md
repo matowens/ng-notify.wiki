@@ -11,9 +11,9 @@ Advanced Usage
 - Sticky Notifications
 - HTML Notifications
 - Roll Your Own
--- Custom Notification Types
--- Custom Themes
--- Custom Styles
+--Custom Notification Types
+--Custom Themes
+--Custom Styles
 
 Definitions
 -Methods
